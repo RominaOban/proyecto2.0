@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Declaración de codificación de caracteres UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Configuración de viewport para responsividad -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página -->
+    <title>Evolución del HTML | Contacto</title>
+    <!-- Enlace a Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/all.css">
+    <!-- Enlace a la hoja de estilos personalizada -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Enlace a Google Fonts para tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Encabezado principal del sitio -->
+    <header class="header">
+        <h1>Evolución del HTML</h1>
+        <!-- Barra de navegación principal -->
+        <nav>
+            <!-- Enlace a página de inicio -->
+            <a href="index.html">
+                <i class="fa-duotone fa-regular fa-house"></i>
+                <span>Inicio</span>
+            </a>
+            <!-- Enlace a línea de tiempo -->
+            <a href="evolucion.html">
+                <i class="fa-duotone fa-regular fa-calendar-lines-pen"></i>
+                <span>Línea de Tiempo</span>
+            </a>
+            <!-- Enlace a página de comparación -->
+            <a href="comparacion.html">
+                <i class="fa-duotone fa-regular fa-code-compare"></i>
+                <span>Comparación</span>
+            </a>
+            <!-- Enlace a galería -->
+            <a href="galeria.html">
+                <i class="fa-duotone fa-regular fa-images"></i>
+                <span>Galería</span>
+            </a>
+            <!-- Enlace a formulario (página actual) -->
+            <a href="formulario.html" class="active">
+                <i class="fa-duotone fa-regular fa-user"></i>
+                <span>Formulario</span>
+            </a>
+        </nav>
+        <!-- Selector de tema claro/oscuro -->
+        <div class="theme-switch">
+            <label class="switch">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider">
+                    <!-- Icono de sol para tema claro -->
+                    <i class="fa-solid fa-sun sun"></i>
+                    <!-- Icono de luna para tema oscuro -->
+                    <i class="fa-solid fa-moon moon"></i>
+                </span>
+            </label>
+        </div>
+    </header>
+    <!-- Contenido principal de la página -->
+    <main class="container">
+        <!-- Sección de contacto con layout de dos columnas -->
+        <section class="contact-layout">
+            <!-- COLUMNA IZQUIERDA: Información y imagen -->
+            <div class="contact-image">
+                <h2>Contáctanos</h2>
+                <p>Tu opinión nos ayuda a mejorar la experiencia web.</p>
+                <img src="img/contacto.png" alt="Contacto HTML">
+            </div>
+            <!-- COLUMNA DERECHA: Formulario de contacto -->
+            <div class="contact-form card">
+                <!-- Formulario con campos de entrada -->
+                <form class="form">
+                    <!-- Campo de texto para nombre -->
+                    <input type="text" placeholder="Nombre" required>
+                    <!-- Campo de email -->
+                    <input type="email" placeholder="Correo" required>
+                    <!-- Campo de área de texto para mensaje -->
+                    <textarea rows="5" placeholder="Mensaje"></textarea>
+                    <!-- Pregunta sobre opinión de la página -->
+                    <h4>¿Qué opinas de la página?</h4>
+                    <!-- Opciones de radio para calificación -->
+                    <label><input type="radio" name="opinion"> Muy buena</label>
+                    <label><input type="radio" name="opinion"> Buena</label>
+                    <label><input type="radio" name="opinion"> Mejorable</label>
+                    <!-- Botón para enviar formulario -->
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- Pie de página -->
+    <footer>
+        <p>2025 - Proyecto HTML</p>
+        <p>Estudiante: Dayana Romina Obando Cedeño</p>
+    </footer>
+    <!-- Script para funcionalidad de cambio de tema -->
+    <script src="js/theme.js"></script>
+</body>
+</html>

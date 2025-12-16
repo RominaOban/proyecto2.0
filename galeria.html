@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metaetiquetas -->
+    <!-- Define el conjunto de caracteres UTF-8 para soporte de caracteres especiales -->
+    <meta charset="UTF-8">
+    <!-- Configura la escala y ancho del viewport para dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página que aparece en la pestaña del navegador -->
+    <title>Galería HTML</title>
+    
+    <!-- Estilos externos -->
+    <!-- Carga la librería de iconos FontAwesome versión 6.4.2 -->
+    <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/all.css">
+    <!-- Carga la hoja de estilos CSS personalizada -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Importa las fuentes de Google Fonts: Poppins y Roboto en diferentes pesos -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Encabezado principal de la página -->
+    <header class="header">
+        <!-- Título principal del sitio -->
+        <h1>Evolución del HTML</h1>
+        
+        <!-- Navegación principal con enlaces a diferentes secciones -->
+        <nav>
+            <!-- Enlace a la página de inicio -->
+            <a href="index.html">
+                <i class="fa-duotone fa-regular fa-house"></i>
+                <span>Inicio</span>
+            </a>
+            <!-- Enlace a la línea de tiempo -->
+            <a href="evolucion.html">
+                <i class="fa-duotone fa-regular fa-calendar-lines-pen"></i>
+                <span>Línea de Tiempo</span>
+            </a>
+            <!-- Enlace a la página de comparación -->
+            <a href="comparacion.html">
+                <i class="fa-duotone fa-regular fa-code-compare"></i>
+                <span>Comparación</span>
+            </a>
+            <!-- Enlace a la galería (página actual, marcada como activa) -->
+            <a href="galeria.html" class="active">
+                <i class="fa-duotone fa-regular fa-images"></i>
+                <span>Galería</span>
+            </a>
+            <!-- Enlace al formulario de contacto -->
+            <a href="formulario.html">
+                <i class="fa-duotone fa-regular fa-user"></i>
+                <span>Formulario</span>
+            </a>
+        </nav>
+        
+        <!-- Selector de tema (modo claro/oscuro) -->
+        <div class="theme-switch">
+            <label class="switch">
+                <!-- Checkbox para activar/desactivar el tema oscuro -->
+                <input type="checkbox" id="themeToggle">
+                <!-- Slider visual con iconos de sol y luna -->
+                <span class="slider">
+                    <i class="fa-solid fa-sun sun"></i>
+                    <i class="fa-solid fa-moon moon"></i>
+                </span>
+            </label>
+        </div>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main class="container">
+        <!-- Sección hero: Banner con título de la galería -->
+        <section class="hero">
+            <h2>Galería HTML</h2>
+        </section>
+
+        <!-- Sección que contiene sidebar y galería en una estructura de dos columnas -->
+        <section class="sabias-container">
+            <!-- Columna izquierda: Sección "Sabías que..." con datos curiosos -->
+            <aside class="sabias-sidebar">
+                <h2>Sabías que...??</h2>
+                <!-- Tarjeta 1: Dato sobre HTML 1.0 -->
+                <div class="sabias-card">
+                    <img src="img/icon_html1.png" alt="Icono de HTML 1.0 representando la primera versión del lenguaje">
+                    HTML 1.0 solo permitía texto y enlaces simples, sin imágenes.
+                </div>
+                <!-- Tarjeta 2: Dato sobre HTML 3.2 -->
+                <div class="sabias-card">
+                    <img src="img/icon_html32.png" alt="Icono de HTML 3.2 mostrando la evolución con soporte para tablas e imágenes">
+                    HTML 3.2 permitió usar tablas e imágenes, mejorando la visualización.
+                </div>
+                <!-- Tarjeta 3: Dato sobre HTML5 -->
+                <div class="sabias-card">
+                    <img src="img/icon_html5.png" alt="Icono de HTML5 con elementos multimedia y características modernas para aplicaciones web">
+                    HTML5 soporta multimedia, semántica y aplicaciones web modernas.
+                </div>
+            </aside>
+
+            <!-- Columna derecha: Galería de imágenes con bloques de contenido -->
+            <div class="main-content">
+                <!-- Sección de galería moderna en formato de bloques -->
+                <section class="gallery-modern">
+                    <!-- Bloque 1: HTML 1.0 -->
+                    <div class="gallery-block">
+                        <!-- Imagen de HTML 1.0 -->
+                        <img src="img/html1.png" alt="HTML 1.0: Interfaz minimalista mostrando solamente texto estructurado con enlaces básicos, sin elementos visuales complejos">
+                        <!-- Información del bloque -->
+                        <div>
+                            <h3>HTML 1.0</h3>
+                            <p>Primera versión del lenguaje HTML, enfocada únicamente en estructura básica del contenido.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bloque 2: HTML 3.2 -->
+                    <div class="gallery-block">
+                        <!-- Imagen de HTML 3.2 -->
+                        <img src="img/html32.png" alt="HTML 3.2: Interfaz mejorada con tablas, imágenes insertadas y mejor disposición visual del contenido">
+                        <!-- Información del bloque -->
+                        <div>
+                            <h3>HTML 3.2</h3>
+                            <p>Introdujo tablas e imágenes, permitiendo una mejor presentación visual.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bloque 3: HTML 4.01 -->
+                    <div class="gallery-block">
+                        <!-- Imagen de HTML 4.01 -->
+                        <img src="img/html401.png" alt="HTML 4.01: Interfaz demostrando la separación entre estructura HTML y diseño con CSS, código más limpio y organizado">
+                        <!-- Información del bloque -->
+                        <div>
+                            <h3>HTML 4.01</h3>
+                            <p>Separación entre contenido y diseño, impulsando el uso de CSS.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bloque 4: HTML5 -->
+                    <div class="gallery-block">
+                        <!-- Imagen de HTML5 -->
+                        <img src="img/html5.png" alt="HTML5: Interfaz moderna con elementos multimedia integrados, semántica avanzada y capacidades para aplicaciones web interactivas">
+                        <!-- Información del bloque -->
+                        <div>
+                            <h3>HTML5</h3>
+                            <p>Versión moderna con soporte multimedia, semántica y aplicaciones web.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página con información de autoría -->
+    <footer>
+        <!-- Año del proyecto -->
+        <p>2025 - Proyecto HTML</p>
+        <!-- Nombre del estudiante -->
+        <p>Estudiante: Dayana Romina Obando Cedeño</p>
+    </footer>
+
+    <!-- Script externo para funcionalidad de cambio de tema (claro/oscuro) -->
+    <script src="js/theme.js"></script>
+</body>
+</html>

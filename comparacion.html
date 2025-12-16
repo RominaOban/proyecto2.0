@@ -1,0 +1,146 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+    <head> 
+        <!-- Configuración de metadatos del documento -->
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>HTML5: Cambios</title> 
+        
+        <!-- Enlaces a recursos externos: iconos y fuentes -->
+        <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/all.css"> 
+        <link rel="stylesheet" href="css/style.css"> 
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet"> 
+    </head> 
+    <body> 
+        <!-- Encabezado con navegación principal -->
+        <header class="header"> 
+            <h1>Evolución del HTML</h1> 
+            <nav> 
+                <!-- Enlaces de navegación a diferentes páginas -->
+                <a href="index.html"> 
+                    <i class="fa-duotone fa-regular fa-house"></i> 
+                    <span>Inicio</span> 
+                </a> 
+                <a href="evolucion.html"> 
+                    <i class="fa-duotone fa-regular fa-calendar-lines-pen"></i> 
+                    <span>Línea de Tiempo</span> 
+                </a> 
+                <a href="comparacion.html" class="active"> 
+                    <i class="fa-duotone fa-regular fa-code-compare"></i> 
+                    <span>Comparación</span> 
+                </a> 
+                <a href="galeria.html"> 
+                    <i class="fa-duotone fa-regular fa-images"></i> 
+                    <span>Galería</span> 
+                </a> 
+                <a href="formulario.html"> 
+                    <i class="fa-duotone fa-regular fa-user"></i> 
+                    <span>Formulario</span> 
+                </a> 
+            </nav> 
+            <!-- Selector de tema claro/oscuro -->
+            <div class="theme-switch">
+                <label class="switch">
+                    <input type="checkbox" id="themeToggle">
+                    <span class="slider">
+                        <i class="fa-solid fa-sun sun"></i>
+                        <i class="fa-solid fa-moon moon"></i>
+                    </span>
+                </label>
+            </div>
+        </header> 
+        
+        <!-- Contenido principal de la página -->
+        <main class="container"> 
+            <!-- Sección introductoria -->
+            <section class="hero"> 
+                <h2>HTML antiguo vs HTML moderno</h2> 
+                <p>Comparación entre etiquetas obsoletas y buenas prácticas actuales</p> 
+            </section> 
+            
+            <!-- Sección con datos curiosos y bloques de comparación -->
+            <section class="sabias-container"> 
+                <!-- Barra lateral con curiosidades -->
+                <aside class="sabias-sidebar"> 
+                    <h2>Sabías que...??</h2> 
+                    <div class="sabias-card"> 
+                        La etiqueta <code>&lt;font&gt;</code> fue eliminada en HTML5 por no ser semántica. 
+                    </div> 
+                    <div class="sabias-card"> 
+                        La etiqueta <code>&lt;center&gt;</code> se reemplaza con CSS para centrar contenido. 
+                    </div> 
+                    <div class="sabias-card"> 
+                        La etiqueta <code>&lt;marquee&gt;</code> fue eliminada por problemas de accesibilidad. 
+                    </div> 
+                </aside> 
+                
+                <!-- Bloques de comparación visual -->
+<!-- Bloques de comparación visual -->
+<section class="card"> 
+    <h2>¿Por qué algunas etiquetas fueron reemplazadas?</h2>
+            <p>Con el avance de la web, el lenguaje HTML tuvo que volverse más claro, semántico y accesible. Por esta razón, muchas etiquetas antiguas dejaron de ser útiles o causaban confusión, siendo declaradas obsoletas en HTML5 y reemplazadas por alternativas más modernas.</p> 
+        <figure>
+            <img src="img/marquee_icon.png" alt="marquee" height="150">
+        </figure>
+</section>
+
+
+            </section> 
+            <h2>Tabla Comparativa</h2>
+            <!-- Tabla comparativa detallada -->
+            <section class="card"> 
+                <table> 
+                    <thead> 
+                        <tr> 
+                            <th>Etiqueta Obsoleta</th> 
+                            <th>Estiqueta Moderna</th> 
+                            <th>Motivo del Cambio</th> 
+                        </tr> 
+                    </thead> 
+                    <tbody> 
+                        <tr> 
+                            <td>&lt;font&gt;</td> 
+                            <td>&lt;span&gt;</td> 
+                            <td>Separar estilo del contenido, ya que el estilo ahora va en CSS.</td> 
+                        </tr> 
+                        <tr> 
+                            <td>&lt;center&gt;</td> 
+                            <td>Estructura + CSS</td> 
+                            <td>HTML5 elimina etiquetas de presentación.</td> 
+                        </tr> 
+                        <tr> 
+                            <td>&lt;u&gt;</td> 
+                            <td>&lt;span&gt;</td> 
+                            <td>Evitar confusión con enlaces subrayados.</td> 
+                        </tr> 
+                        <tr> 
+                            <td>&lt;strike&gt;</td> 
+                            <td>&lt;del&gt;</td> 
+                            <td>Mejor semántica para texto eliminado.</td> 
+                        </tr> 
+                        <tr> 
+                            <td>&lt;big&gt;</td> 
+                            <td>&lt;span&gt;</td> 
+                            <td>El tamaño se controla mediante estilos externos.</td> 
+                        </tr> 
+                    </tbody> 
+                </table> 
+            </section> 
+            
+            <!-- Sección de conclusión -->
+            <section class="card"> 
+                <h3>Conclusión</h3> 
+                <p>HTML moderno promueve accesibilidad, separación de responsabilidades y una mejor experiencia para el usuario, dejando atrás prácticas obsoletas.</p> 
+            </section> 
+        </main> 
+        
+        <!-- Pie de página -->
+        <footer> 
+            <p>2025 - Proyecto HTML</p> 
+            <p>Estudiante: Dayana Romina Obando Cedeño</p> 
+        </footer> 
+        
+        <!-- Script externo para funcionalidad de tema -->
+        <script src="js/theme.js"></script> 
+    </body> 
+</html>

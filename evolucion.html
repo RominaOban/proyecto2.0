@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <!-- Declaración del tipo de documento HTML5 -->
+        <meta charset="UTF-8">
+        <!-- Codificación de caracteres UTF-8 -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Configuración responsive para dispositivos móviles -->
+        <title>Línea de Tiempo HTML</title>
+        <!-- Título de la página -->
+        
+        <!-- Enlace a Font Awesome para iconos -->
+        <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.4.2/css/all.css">
+        <!-- Enlace a la hoja de estilos personalizada -->
+        <link rel="stylesheet" href="css/style.css">
+        <!-- Enlace a Google Fonts para tipografías Poppins y Roboto -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!-- Encabezado principal de la página -->
+        <header class="header">
+            <h1>Evolución del HTML</h1>
+            <!-- Menú de navegación principal -->
+            <nav>
+                <a href="index.html">
+                    <i class="fa-duotone fa-regular fa-house"></i>
+                    <span>Inicio</span>
+                </a>
+                <a href="evolucion.html" class="active">
+                    <i class="fa-duotone fa-regular fa-calendar-lines-pen"></i>
+                    <span>Línea de Tiempo</span>
+                </a>
+                <a href="comparacion.html">
+                    <i class="fa-duotone fa-regular fa-code-compare"></i>
+                    <span>Comparación</span>
+                </a>
+                <a href="galeria.html">
+                    <i class="fa-duotone fa-regular fa-images"></i>
+                    <span>Galería</span>
+                </a>
+                <a href="formulario.html">
+                    <i class="fa-duotone fa-regular fa-user"></i>
+                    <span>Formulario</span>
+                </a>
+            </nav>
+            <!-- Switch para cambio de tema claro/oscuro -->
+            <div class="theme-switch">
+                <label class="switch">
+                    <input type="checkbox" id="themeToggle">
+                    <span class="slider">
+                        <i class="fa-solid fa-sun sun"></i>
+                        <i class="fa-solid fa-moon moon"></i>
+                    </span>
+                </label>
+            </div>
+        </header>
+        
+        <!-- Contenido principal -->
+        <main class="container">
+            <!-- Sección héroe con título y subtítulo -->
+            <section class="hero">
+                <h2>Línea de tiempo del HTML</h2>
+                <p>Versiones más importantes</p>
+            </section>
+            
+            <!-- Contenedor principal con sidebar y contenido -->
+            <section class="sabias-container">
+                <!-- Barra lateral: Datos curiosos -->
+                <aside class="sabias-sidebar">
+                    <h2>Sabías que...??</h2>
+                    <div class="sabias-card">
+                        <img src="img/icon1.png" alt="dato"> HTML 1.0 solo permitía texto y enlaces básicos.
+                    </div>
+                    <div class="sabias-card">
+                        <img src="img/icon2.png" alt="dato"> HTML 3.2 introdujo tablas y scripts, mejorando la presentación.
+                    </div>
+                    <div class="sabias-card">
+                        <img src="img/icon3.png" alt="dato"> HTML5 incluye etiquetas semánticas y soporte multimedia.
+                    </div>
+                </aside>
+                
+                <!-- Contenido principal con tarjetas de versiones HTML -->
+                <div class="main-content">
+                    <section class="cards">
+                        <!-- Tarjeta HTML 1.0 -->
+                        <article class="card">
+                            <h3>1991 – HTML 1.0</h3>
+                            <p>Versión inicial con texto y enlaces básicos.</p>
+                            <p><strong>Dato curioso:</strong> No existían imágenes ni tablas; solo texto plano y enlaces.</p>
+                        </article>
+                        <!-- Tarjeta HTML 2.0 -->
+                        <article class="card">
+                            <h3>1995 – HTML 2.0</h3>
+                            <p>Se introducen formularios web.</p>
+                            <p><strong>Dato curioso:</strong> Esta versión permitió a los usuarios enviar datos a servidores por primera vez mediante formularios.</p>
+                        </article>
+                        <!-- Tarjeta HTML 3.2 -->
+                        <article class="card">
+                            <h3>1997 – HTML 3.2</h3>
+                            <p>Soporte para tablas y scripts.</p>
+                            <p><strong>Dato curioso:</strong> Se popularizó el uso de tablas para maquetar páginas completas, algo que hoy en día es desaconsejado.</p>
+                        </article>
+                        <!-- Tarjeta HTML 4.01 -->
+                        <article class="card">
+                            <h3>1999 – HTML 4.01</h3>
+                            <p>Separación entre estructura y presentación.</p>
+                            <p><strong>Dato curioso:</strong> HTML 4.01 introdujo hojas de estilo (CSS) para que el diseño se mantuviera separado del contenido.</p>
+                        </article>
+                        <!-- Tarjeta HTML5 -->
+                        <article class="card">
+                            <h3>2014 – HTML5</h3>
+                            <p>Multimedia, semántica y accesibilidad.</p>
+                            <p><strong>Dato curioso:</strong> Ahora se pueden incluir video y audio directamente en la página sin plugins, y los buscadores entienden mejor la estructura del contenido.</p>
+                        </article>
+                    </section>
+                </div>
+            </section>
+            
+            <!-- Sección con imagen de línea de tiempo visual -->
+            <section class="card">
+                <img src="img/lineatiempo.png" alt="Linea de tiempo creativa HTML" class="linea-tiempo">
+            </section>
+        </main>
+        
+        <!-- Pie de página -->
+        <footer>
+            <p>2025 - Proyecto HTML</p>
+            <p>Estudiante: Dayana Romina Obando Cedeño</p>
+        </footer>
+        
+        <!-- Script para funcionalidad de cambio de tema -->
+        <script src="js/theme.js"></script>
+    </body>
+</html>

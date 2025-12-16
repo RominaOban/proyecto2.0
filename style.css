@@ -1,0 +1,481 @@
+/* ============================= */
+/* ===== VARIABLES DE TEMA ===== */
+/* ============================= */
+:root {
+    --font-title: 'Oswald', sans-serif;
+    --font-text: 'Open Sans', sans-serif;
+    --bg: #ffffff;
+    --text: #1f2937;
+    --primary: #44acdb;
+    --secondary: #ade7f1;
+    --shadow: rgba(0, 0, 0, 0.15);
+    --card: color-mix(in srgb, var(--bg) 50%, var(--primary) 50%);
+}
+
+/* Tema oscuro */
+body.dark {
+    --bg: #0e182e;
+    --text: #e5e7eb;
+    --primary: #44acdb;
+    --secondary: #ade7f1;
+    --shadow: rgba(70, 69, 69, 0.5);
+    --card: color-mix(in srgb, var(--bg) 50%, var(--primary) 50%);
+}
+
+/* ============================= */
+/* ===== ESTILOS GENERALES ===== */
+/* ============================= */
+body {
+    margin: 0;
+    font-family: var(--font-text);
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-title);
+    letter-spacing: 0.4px;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* ============================= */
+/* ===== HEADER Y NAV ========= */
+/* ============================= */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: var(--primary);
+    color: rgb(255, 255, 255);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 1.6rem;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 14px;
+    font-weight: 500;
+    font-family: var(--font-title);
+    text-decoration: none;
+    color: white;
+    transition: background 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+nav a.active {
+    background: rgba(255, 255, 255, 0.35);
+}
+
+nav a i {
+    font-size: 1.1rem;
+}
+
+/* ============================= */
+/* ===== CONTENEDOR ========= */
+/* ============================= */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 1.5rem 2rem;
+}
+
+/* ============================= */
+/* ===== HERO ================ */
+/* ============================= */
+.hero {
+    padding: 2.5rem 2rem;
+    text-align: center;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--card), color-mix(in srgb, var(--primary) 15%, transparent));
+}
+
+/* ============================= */
+/* ===== CARDS =============== */
+/* ============================= */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    justify-items: stretch;
+}
+
+.card {
+    background: var(--card);
+    padding: 1.2rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px var(--shadow);
+    font-size: 0.95rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px var(--shadow);
+}
+
+/* ============================= */
+/* ===== TABLA MODERNA ========= */
+/* ============================= */
+table {
+    width: 100%;
+    margin: 2rem 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: var(--card);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px var(--shadow);
+}
+
+thead {
+    background: linear-gradient(135deg, var(--primary), color-mix(in srgb, var(--primary) 10%, var(--bg)));
+    color: white;
+}
+
+thead th, tbody td {
+    padding: 1rem;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background: color-mix(in srgb, var(--card) 20%, var(--primary) 50%);
+}
+
+tbody tr:hover {
+    background: color-mix(in srgb, var(--primary) 20%, transparent);
+}
+
+/* ============================= */
+/* ===== GALERÍA ============== */
+/* ============================= */
+.gallery-modern {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.gallery-block {
+    background: var(--card);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 28px var(--shadow);
+    transition: transform 0.3s;
+}
+
+.gallery-block:hover {
+    transform: translateY(-6px);
+}
+
+.gallery-block img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+
+.gallery-block div {
+    padding: 1.4rem;
+}
+
+.linea-tiempo {
+    width: 100%;   /* ahora sí funciona */
+    height: auto;  /* mantiene la proporción */
+}
+
+
+/* ============================= */
+/* ===== FORMULARIO ========== */
+/* ============================= */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.contact-image img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px var(--shadow);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 32px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, var(--card), color-mix(in srgb, var(--primary) 50%, transparent));
+}
+
+.form input, .form textarea {
+    padding: 14px;
+    border-radius: 16px;
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.form button {
+    padding: 14px;
+    border-radius: 18px;
+    border: none;
+    background: linear-gradient(135deg, var(--primary), color-mix(in srgb, var(--primary) 30%, var(--bg)));
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px var(--shadow);
+}
+
+/* ============================= */
+/* ===== FOOTER ============== */
+/* ============================= */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: var(--card);
+    margin-top: 3rem;
+}
+
+/* ============================= */
+/* ===== SWITCH DE TEMA ======= */
+/* ============================= */
+.theme-switch {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: -36px; /* sube el switch */
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 52px;
+    height: 28px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 34px;
+    background: var(--secondary);
+    transition: background 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    border-radius: 50%;
+    background: var(--bg);
+    transition: transform 0.3s;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(24px);
+}
+
+/* Íconos dentro del slider */
+.slider i {
+    position: absolute;
+    top: 49%;
+    transform: translateY(-45%);
+    font-size: 0.8rem;
+    pointer-events: none;
+}
+
+.slider i.sun {
+    left: 6px;
+    color: #fcd34d;
+}
+
+.slider i.moon {
+    right: 9px;
+    color: #94a3b8;
+}
+
+body.dark .slider i.sun {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+body.dark .slider i.moon {
+    color: #f7d55c;
+}
+
+/* ============================= */
+/* ===== SIDE IMAGES ========== */
+/* ============================= */
+.side-images .side-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.side-images .side-container img {
+    width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+
+.side-images .side-container p {
+    flex: 1;
+    margin: 0 1rem;
+    text-align: center;
+    font-size: 1rem;
+}
+
+/* ============================= */
+/* ===== SECCIÓN SABÍAS QUE ===== */
+/* ============================= */
+.sabias-container {
+    display: flex;
+    gap: 2.5rem;
+    margin-top: 2rem;
+}
+
+.sabias-sidebar {
+    flex: 0 0 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    position: sticky;
+    top: 100px;
+}
+
+.sabias-sidebar h2 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.25rem;
+    text-align: left;
+    color: var(--primary);
+}
+
+.sabias-card {
+    background: var(--card);
+    padding: 0.8rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px var(--shadow);
+    font-size: 0.85rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.sabias-card img {
+    max-width: 180px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.sabias-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 12px 25px var(--shadow);
+}
+
+.sabias-container .card {
+    flex: 1;
+    padding: 1.5rem;
+    border-radius: 16px;
+}
+
+.sabias-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+}
+
+.sabias-container th, .sabias-container td {
+    padding: 1rem 1.2rem;
+    border: 1px solid var(--secondary);
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.sabias-container thead {
+    background: linear-gradient(135deg, var(--primary), color-mix(in srgb, var(--primary) 70%, var(--bg)));
+    color: white;
+    font-weight: 600;
+}
+
+.sabias-container tbody tr:nth-child(even) {
+    background: color-mix(in srgb, var(--card) 85%, var(--primary) 15%);
+}
+
+.sabias-container tbody tr:hover {
+    background: color-mix(in srgb, var(--primary) 20%, transparent);
+    transition: background 0.3s;
+}
+
+/* ============================= */
+/* ===== RESPONSIVE ========== */
+/* ============================= */
+@media (max-width: 900px) {
+    .sabias-container {
+        flex-direction: column;
+    }
+    .sabias-sidebar {
+        position: relative;
+        top: auto;
+    }
+    .cards, .gallery-modern {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    nav a span {
+        display: none;
+    }
+    nav a {
+        padding: 10px;
+    }
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
